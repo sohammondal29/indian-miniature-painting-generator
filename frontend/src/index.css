@@ -1071,26 +1071,261 @@ body {
   gap: 4px;
 }
 
-/* ===== ABOUT SECTION ===== */
+/* =========================
+   ABOUT SECTION
+   ========================= */
+
 .about-section {
-  max-width: 720px;
+  max-width: 1050px;
   margin: 0 auto;
-  padding: 40px 48px 80px;
+  padding: 75px 40px 100px;
+}
+
+.about-content {
+  max-width: 820px;
+  margin: 0 auto 80px;
   text-align: center;
 }
 
-.about-section h2 {
+.about-content h2 {
   font-family: var(--font-heading);
-  font-size: 30px;
+  font-size: 44px;
+  font-weight: 600;
   color: var(--maroon);
-  margin-bottom: 16px;
+  margin: 0 0 28px;
 }
 
-.about-section p {
+.about-content p {
+  color: var(--brown-light);
   font-size: 15px;
-  color: var(--brown);
-  line-height: 1.8;
-  margin-bottom: 16px;
+  line-height: 1.85;
+  margin: 0 0 18px;
+}
+
+.about-content strong {
+  color: var(--maroon);
+  font-weight: 600;
+}
+
+
+/* =========================
+   RESEARCH TEAM
+   ========================= */
+
+.team-section {
+  padding-top: 10px;
+}
+
+.team-header {
+  max-width: 720px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.team-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: var(--gold-muted);
+}
+
+.team-header h2 {
+  font-family: var(--font-heading);
+  font-size: 34px;
+  font-weight: 600;
+
+  color: var(--maroon);
+
+  margin: 0 0 12px;
+}
+
+.team-header p {
+  color: var(--brown-light);
+  font-size: 14px;
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+
+/* =========================
+   TEAM GRID
+   ========================= */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+
+/* Team Card */
+
+.team-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 105px;
+
+  padding: 22px 25px;
+
+  background: var(--cream);
+
+  border: 1px solid var(--border-ornate);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-soft);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* Subtle decorative line */
+
+.team-card::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+  bottom: 0;
+
+  width: 3px;
+
+  background: var(--gold-muted);
+
+  transform: scaleY(0);
+
+  transform-origin: bottom;
+
+  transition: transform 0.25s ease;
+}
+
+
+.team-card:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--gold-muted);
+
+  box-shadow: var(--shadow-card);
+}
+
+
+.team-card:hover::before {
+  transform: scaleY(1);
+}
+
+
+/* Number */
+
+.team-number {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  margin-right: 18px;
+
+  border-radius: 50%;
+
+  background: rgba(196, 149, 58, 0.09);
+
+  border: 1px solid rgba(196, 149, 58, 0.25);
+
+  color: var(--gold-muted);
+
+  font-family: var(--font-heading);
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* Name */
+
+.team-info h3 {
+  font-family: var(--font-heading);
+
+  color: var(--maroon);
+
+  font-size: 20px;
+  font-weight: 600;
+
+  margin: 0 0 5px;
+}
+
+
+/* Role */
+
+.team-role {
+  display: block;
+
+  color: var(--brown-light);
+
+  font-size: 11px;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   LAST CARD CENTERED
+   ========================= */
+
+.team-card:last-child {
+  grid-column: 1 / -1;
+  width: calc(50% - 9px);
+  margin: 0;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 700px) {
+
+  .about-section {
+    padding: 55px 24px 80px;
+  }
+
+  .about-content {
+    margin-bottom: 60px;
+  }
+
+  .about-content h2 {
+    font-size: 36px;
+  }
+
+  .team-header h2 {
+    font-size: 29px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card:last-child {
+    grid-column: auto;
+    width: auto;
+  }
 }
 
 /* ===== FOOTER ===== */
@@ -1156,4 +1391,556 @@ body {
   .result-actions { flex-direction: column; }
   .btn-action { justify-content: center; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+}
+
+/* =========================
+   RESOURCES SECTION
+   ========================= */
+
+.resources-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px 100px;
+}
+
+.resources-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 55px;
+}
+
+.resources-header h1 {
+  font-family: var(--font-heading);
+  font-size: 44px;
+  font-weight: 600;
+  color: var(--maroon);
+  margin-bottom: 14px;
+}
+
+.resources-header p {
+  color: var(--brown-light);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.resources-subsection {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.resources-subsection h2 {
+  font-family: var(--font-heading);
+  color: var(--maroon);
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.resources-subsection p {
+  color: var(--brown-light);
+  font-size: 14px;
+}
+
+/* Three dataset boxes */
+
+.dataset-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.dataset-card {
+  padding: 30px;
+  background: var(--cream);
+  border: 1px solid var(--border-ornate);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dataset-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-card);
+}
+
+.dataset-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(196, 149, 58, 0.12);
+  color: var(--gold-muted);
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.dataset-card h3 {
+  font-family: var(--font-heading);
+  color: var(--maroon);
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.dataset-card p {
+  color: var(--brown-light);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 66px;
+  margin-bottom: 20px;
+}
+
+.dataset-count {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 12px;
+  background: rgba(196, 149, 58, 0.07);
+  border-radius: 8px;
+}
+
+.dataset-count strong {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  color: var(--maroon);
+}
+
+.dataset-count span {
+  font-size: 11px;
+  color: var(--brown-light);
+}
+
+.dataset-link {
+  display: inline-block;
+  color: var(--gold-muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.dataset-link:hover {
+  border-bottom-color: var(--gold-muted);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .dataset-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resources-section {
+    padding: 50px 24px 80px;
+  }
+}
+
+/* =========================
+   RESEARCH PAPER SECTION
+   ========================= */
+
+.paper-section {
+  margin-top: 75px;
+}
+
+.paper-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 42px 48px;
+  background: var(--cream);
+  border: 1px solid var(--border-ornate);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.paper-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.paper-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.paper-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--gold-muted);
+}
+
+.paper-card h2 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--maroon);
+  margin-bottom: 20px;
+}
+
+.paper-card p {
+  color: var(--brown-light);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.paper-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 25px 0;
+  color: var(--brown-light);
+  font-size: 11px;
+}
+
+.paper-link {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid var(--gold-muted);
+  border-radius: 6px;
+  color: var(--gold-muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.paper-link:hover {
+  background: var(--gold-muted);
+  color: var(--cream);
+}
+
+@media (max-width: 700px) {
+  .paper-card {
+    padding: 30px 24px;
+  }
+
+  .paper-card h2 {
+    font-size: 23px;
+  }
+
+  .paper-meta {
+    gap: 6px;
+  }
+}
+
+/* =========================
+   PROJECT TIMELINE
+   ========================= */
+
+.timeline-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 75px 40px 100px;
+}
+
+
+/* ---------- Header ---------- */
+
+.timeline-header {
+  max-width: 720px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.timeline-header h1 {
+  font-family: var(--font-heading);
+  font-size: 44px;
+  font-weight: 600;
+  color: var(--maroon);
+  margin: 0 0 14px;
+}
+
+.timeline-header p {
+  color: var(--brown-light);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+}
+
+
+/* Vertical line */
+
+.timeline::before {
+  content: "";
+  position: absolute;
+
+  left: 180px;
+  top: 8px;
+  bottom: 8px;
+
+  width: 1px;
+
+  background: var(--border-ornate);
+}
+
+
+/* ---------- Timeline item ---------- */
+
+.timeline-item {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 150px 60px 1fr;
+
+  min-height: 185px;
+}
+
+
+/* ---------- Date ---------- */
+
+.timeline-date {
+  padding-top: 4px;
+  padding-right: 28px;
+
+  text-align: right;
+
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+
+  color: var(--maroon);
+}
+
+
+/* ---------- Dot ---------- */
+
+.timeline-dot {
+  position: relative;
+
+  z-index: 2;
+
+  width: 14px;
+  height: 14px;
+
+  margin-top: 5px;
+  margin-left: 23px;
+
+  border-radius: 50%;
+
+  background: var(--cream);
+
+  border: 2px solid var(--gold-muted);
+
+  box-shadow:
+    0 0 0 5px rgba(196, 149, 58, 0.08);
+}
+
+
+/* ---------- Content Card ---------- */
+
+.timeline-content {
+  position: relative;
+
+  margin-left: 20px;
+  margin-bottom: 30px;
+
+  padding: 25px 28px;
+
+  background: var(--cream);
+
+  border: 1px solid var(--border-ornate);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-soft);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* Hover */
+
+.timeline-content:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--gold-muted);
+
+  box-shadow: var(--shadow-card);
+}
+
+
+/* ---------- Number + Heading ---------- */
+
+.timeline-title {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 14px;
+
+  margin-bottom: 10px;
+}
+
+
+/* Number */
+
+.timeline-number {
+  flex-shrink: 0;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  color: var(--gold-muted);
+}
+
+
+/* Heading */
+
+.timeline-content h2 {
+  font-family: var(--font-heading);
+
+  font-size: 23px;
+  line-height: 1.35;
+
+  font-weight: 600;
+
+  color: var(--maroon);
+
+  margin: 0;
+}
+
+
+/* ---------- Description ---------- */
+
+.timeline-content p {
+  margin: 0;
+
+  color: var(--brown-light);
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 800px) {
+
+  .timeline-section {
+    padding: 55px 24px 80px;
+  }
+
+  .timeline-header {
+    margin-bottom: 50px;
+  }
+
+  .timeline-header h1 {
+    font-size: 38px;
+  }
+
+  /* Move vertical line */
+  .timeline::before {
+    left: 18px;
+  }
+
+  .timeline-item {
+    display: grid;
+
+    grid-template-columns: 38px 1fr;
+
+    min-height: auto;
+
+    margin-bottom: 25px;
+  }
+
+  /* Date moves above card */
+  .timeline-date {
+    grid-column: 2;
+
+    text-align: left;
+
+    padding: 0;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+  }
+
+  /* Dot */
+  .timeline-dot {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+
+    margin-left: 11px;
+    margin-top: 3px;
+  }
+
+  /* Card */
+  .timeline-content {
+    grid-column: 2;
+
+    margin-left: 0;
+    margin-bottom: 0;
+
+    padding: 22px;
+  }
+
+  .timeline-content h2 {
+    font-size: 20px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 500px) {
+
+  .timeline-section {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .timeline-header h1 {
+    font-size: 34px;
+  }
+
+  .timeline-title {
+    gap: 10px;
+
+    align-items: flex-start;
+  }
+
+  .timeline-number {
+    padding-top: 4px;
+  }
+
+  .timeline-content {
+    padding: 20px;
+  }
+
+  .timeline-content h2 {
+    font-size: 18px;
+  }
+
+  .timeline-content p {
+    font-size: 12px;
+  }
 }

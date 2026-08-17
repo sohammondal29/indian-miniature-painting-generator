@@ -6,6 +6,8 @@ export default function Header({ activeSection, onNavigate }) {
   const links = [
     { id: 'create', label: 'Create' },
     { id: 'gallery', label: 'Gallery' },
+    { id: 'resources', label: 'Resources' },
+    { id: 'timeline', label: 'Timeline' },
     { id: 'about', label: 'About' },
   ];
 
