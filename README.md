@@ -147,17 +147,6 @@ Returns a generated `image/png` response (or a JSON `{ "error": "..." }` message
 
 ---
 
-## Datasets & Research Paper
-
-Links referenced in the application's **Resources** section (`frontend/src/App.jsx`):
-
-- **Kangra Miniature Paintings (300+ paintings):** [Google Drive](https://drive.google.com/drive/folders/1-pSuH-dF6UNfgSzvSwoWf1gkencivM04?usp=sharing)
-- **Ragamala Miniature Paintings (40+ paintings):** [Google Drive](https://drive.google.com/drive/folders/1BuUJI5i_xTsipJh5x6uqR3Qh85uTCf12)
-- **Mughal Miniature Paintings (450+ metadata & annotations):** [Google Drive](https://drive.google.com/drive/folders/1FA1C4KFiZeWXwwk_Z7ESb4JlkslVKoG6)
-- **Research Paper:** *Cultural Lenses and Computational Canvases: Rearticulating Mughal and Kangra Miniature Paintings through Artificial Intelligence* — [Read Paper](https://drive.google.com/file/d/1Wt8YXoVCGpWTTsxnwt71g-ObIoLMA1WC/view?usp=drive_link)
-
----
-
 ## Team
 
 - **Priyadarshi Patnaik** — Supervisor
