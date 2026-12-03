@@ -6,7 +6,7 @@ A full-stack AI studio for generating **Mughal** and **Kangra** Indian miniature
 
 ## Features
 
-- **Two Painting Traditions:** Generate artwork in **Mughal** (`flux_mughal_lora_v2.safetensors`) or **Kangra** (`kangra_flux_lora_v1.safetensors`) miniature styles using LoRA weights from [`abhilashab1/indian-painting-loras`](https://huggingface.co/abhilashab1/indian-painting-loras).
+- **Two Painting Traditions:** Generate artwork in **Mughal** (`flux_mughal_lora_v2.safetensors`) or **Kangra** (`kangra_flux_lora_v1.safetensors`) miniature styles using LoRA weights.
 - **Interactive Studio (`Create`):**
   - Prompt editor with character counter and pre-filled Mughal miniature example prompt.
   - Style selector cards for **Mughal** and **Kangra** traditions.
@@ -84,7 +84,7 @@ npm install
 Configure the backend endpoint in `frontend/.env`:
 
 ```env
-VITE_API_URL=https://abhilashab461--flux-indian-painting-api-generate-image.modal.run
+VITE_API_URL=backend_API
 ```
 
 > If `VITE_API_URL` is omitted, `frontend/src/services/imageGeneration.js` falls back to `/api`, which `frontend/vite.config.js` proxies to the Modal endpoint above during development.
